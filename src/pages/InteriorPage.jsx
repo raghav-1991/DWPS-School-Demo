@@ -81,7 +81,9 @@ const ExploreSplit = ({ b }) => (
           <div key={c.name} className="xbox">
             <span className="xbox__icon"><Icon /></span>
             <h3 className="xbox__name">{c.name}</h3>
-            <p className="xbox__note">{c.note}</p>
+            {(Array.isArray(c.note) ? c.note : [c.note]).map((t, i) => (
+              <p key={i} className="xbox__note" style={i ? { marginTop: ".75rem" } : undefined}>{t}</p>
+            ))}
           </div>
         );
       })}
