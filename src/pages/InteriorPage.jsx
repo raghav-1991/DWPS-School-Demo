@@ -434,6 +434,7 @@ function CareerForm() {
 
 /* b.items (explicit filenames) gives a page its own dedicated photo set; otherwise falls back to the shared numbered gallery-XX.jpg pool (44 photos).
    b.equal keeps every tile the same 4/3 ratio (skips the staggered tall/short masonry mix) so all boxes come out the same size.
+   b.rows lays tiles out row by row instead of column by column, so the first items fill the top of the page.
    b.focus (optional map of filename -> "x% y%") overrides the crop position for individual off-center photos. */
 const GALLERY_POOL_SIZE = 44;
 function Gallery({ b }) {
@@ -444,7 +445,7 @@ function Gallery({ b }) {
   return (
     <>
     {b.title && <SectionHead eyebrow={b.eyebrow || "Gallery"} title={b.title} />}
-    <div className="masonry">
+    <div className={cx("masonry", b.rows && "masonry--rows")}>
       {files.map((file, i) => {
         const tall = !b.equal && i % 3 === 1;
         return (

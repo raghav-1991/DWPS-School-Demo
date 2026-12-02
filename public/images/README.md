@@ -54,4 +54,7 @@ The website loads each image from this folder by name — no code changes needed
 | `gallery-06.jpg` | Gallery masonry | 4:3 | 800x600 |
 | `gallery-07.jpg` | Gallery masonry | 4:3 | 800x600 |
 | `gallery-08.jpg` | Gallery masonry | 3:4 | 660x880 |
+| `cultural-celebration-gallery-17.jpg` to `cultural-celebration-gallery-60.jpg` | Cultural Celebration gallery | 4:3 tile (cropped by CSS) | max 1600px long side |
+| `student-activities-gallery-25.jpg` to `student-activities-gallery-40.jpg` | Kindergarten activities gallery | 4:3 tile (cropped by CSS) | max 1600px long side |
+| `achievements-gallery-20.jpg` to `achievements-gallery-21.jpg` | Student achievements gallery | 4:3 tile (cropped by CSS) | max 1600px long side |
 | `contact-map.jpg` | Contact | 4:3 | 800x600 |

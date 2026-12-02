@@ -856,7 +856,26 @@ export const CONTENT = {
    {
     "type": "gallery",
     "equal": true,
-    "items": ["student-activities-gallery-01.jpg", "student-activities-gallery-02.jpg", "student-activities-gallery-03.jpg", "student-activities-gallery-04.jpg", "student-activities-gallery-05.jpg", "student-activities-gallery-06.jpg", "student-activities-gallery-07.jpg", "student-activities-gallery-08.jpg", "student-activities-gallery-09.jpg", "student-activities-gallery-10.jpg", "student-activities-gallery-11.jpg", "student-activities-gallery-12.jpg", "student-activities-gallery-13.jpg", "student-activities-gallery-14.jpg", "student-activities-gallery-15.jpg", "student-activities-gallery-16.jpg", "student-activities-gallery-17.jpg", "student-activities-gallery-18.jpg", "student-activities-gallery-19.jpg", "student-activities-gallery-20.jpg", "student-activities-gallery-21.jpg", "student-activities-gallery-22.jpg", "student-activities-gallery-23.jpg", "student-activities-gallery-24.jpg"]
+    "rows": true,
+    "items": ["student-activities-gallery-25.jpg", "student-activities-gallery-26.jpg", "student-activities-gallery-27.jpg", "student-activities-gallery-28.jpg", "student-activities-gallery-29.jpg", "student-activities-gallery-30.jpg", "student-activities-gallery-31.jpg", "student-activities-gallery-32.jpg", "student-activities-gallery-33.jpg", "student-activities-gallery-34.jpg", "student-activities-gallery-35.jpg", "student-activities-gallery-36.jpg", "student-activities-gallery-37.jpg", "student-activities-gallery-38.jpg", "student-activities-gallery-39.jpg", "student-activities-gallery-40.jpg", "student-activities-gallery-01.jpg", "student-activities-gallery-02.jpg", "student-activities-gallery-03.jpg", "student-activities-gallery-04.jpg", "student-activities-gallery-05.jpg", "student-activities-gallery-06.jpg", "student-activities-gallery-07.jpg", "student-activities-gallery-08.jpg", "student-activities-gallery-09.jpg", "student-activities-gallery-10.jpg", "student-activities-gallery-11.jpg", "student-activities-gallery-12.jpg", "student-activities-gallery-13.jpg", "student-activities-gallery-14.jpg", "student-activities-gallery-15.jpg", "student-activities-gallery-16.jpg", "student-activities-gallery-17.jpg", "student-activities-gallery-18.jpg", "student-activities-gallery-19.jpg", "student-activities-gallery-20.jpg", "student-activities-gallery-21.jpg", "student-activities-gallery-22.jpg", "student-activities-gallery-23.jpg", "student-activities-gallery-24.jpg"],
+    "focus": {
+     "student-activities-gallery-25.jpg": "50% 50%",
+     "student-activities-gallery-26.jpg": "50% 50%",
+     "student-activities-gallery-27.jpg": "50% 50%",
+     "student-activities-gallery-28.jpg": "50% 50%",
+     "student-activities-gallery-29.jpg": "50% 33%",
+     "student-activities-gallery-30.jpg": "50% 36%",
+     "student-activities-gallery-31.jpg": "50% 26%",
+     "student-activities-gallery-32.jpg": "50% 29%",
+     "student-activities-gallery-33.jpg": "50% 50%",
+     "student-activities-gallery-34.jpg": "50% 39%",
+     "student-activities-gallery-35.jpg": "50% 68%",
+     "student-activities-gallery-36.jpg": "50% 61%",
+     "student-activities-gallery-37.jpg": "50% 73%",
+     "student-activities-gallery-38.jpg": "50% 73%",
+     "student-activities-gallery-39.jpg": "50% 77%",
+     "student-activities-gallery-40.jpg": "50% 77%"
+    }
    },
    {
     "type": "cta"
@@ -1466,7 +1485,54 @@ export const CONTENT = {
     "eyebrow": "Cultural Celebration",
     "title": "Moments from Cultural Celebrations",
     "equal": true,
-    "items": ["cultural-celebration-gallery-01.jpg", "cultural-celebration-gallery-02.jpg", "cultural-celebration-gallery-03.jpg", "cultural-celebration-gallery-04.jpg", "cultural-celebration-gallery-05.jpg", "cultural-celebration-gallery-06.jpg", "cultural-celebration-gallery-07.jpg", "cultural-celebration-gallery-08.jpg", "cultural-celebration-gallery-09.jpg", "cultural-celebration-gallery-10.jpg", "cultural-celebration-gallery-11.jpg", "cultural-celebration-gallery-12.jpg", "cultural-celebration-gallery-13.jpg", "cultural-celebration-gallery-14.jpg", "cultural-celebration-gallery-15.jpg", "cultural-celebration-gallery-16.jpg"]
+    "rows": true,
+    "items": ["cultural-celebration-gallery-17.jpg", "cultural-celebration-gallery-18.jpg", "cultural-celebration-gallery-19.jpg", "cultural-celebration-gallery-20.jpg", "cultural-celebration-gallery-21.jpg", "cultural-celebration-gallery-22.jpg", "cultural-celebration-gallery-23.jpg", "cultural-celebration-gallery-24.jpg", "cultural-celebration-gallery-25.jpg", "cultural-celebration-gallery-26.jpg", "cultural-celebration-gallery-27.jpg", "cultural-celebration-gallery-28.jpg", "cultural-celebration-gallery-29.jpg", "cultural-celebration-gallery-30.jpg", "cultural-celebration-gallery-31.jpg", "cultural-celebration-gallery-32.jpg", "cultural-celebration-gallery-33.jpg", "cultural-celebration-gallery-34.jpg", "cultural-celebration-gallery-35.jpg", "cultural-celebration-gallery-36.jpg", "cultural-celebration-gallery-37.jpg", "cultural-celebration-gallery-38.jpg", "cultural-celebration-gallery-39.jpg", "cultural-celebration-gallery-40.jpg", "cultural-celebration-gallery-41.jpg", "cultural-celebration-gallery-42.jpg", "cultural-celebration-gallery-43.jpg", "cultural-celebration-gallery-44.jpg", "cultural-celebration-gallery-45.jpg", "cultural-celebration-gallery-46.jpg", "cultural-celebration-gallery-47.jpg", "cultural-celebration-gallery-48.jpg", "cultural-celebration-gallery-49.jpg", "cultural-celebration-gallery-50.jpg", "cultural-celebration-gallery-51.jpg", "cultural-celebration-gallery-52.jpg", "cultural-celebration-gallery-53.jpg", "cultural-celebration-gallery-54.jpg", "cultural-celebration-gallery-55.jpg", "cultural-celebration-gallery-56.jpg", "cultural-celebration-gallery-57.jpg", "cultural-celebration-gallery-58.jpg", "cultural-celebration-gallery-59.jpg", "cultural-celebration-gallery-60.jpg", "cultural-celebration-gallery-01.jpg", "cultural-celebration-gallery-02.jpg", "cultural-celebration-gallery-03.jpg", "cultural-celebration-gallery-04.jpg", "cultural-celebration-gallery-05.jpg", "cultural-celebration-gallery-06.jpg", "cultural-celebration-gallery-07.jpg", "cultural-celebration-gallery-08.jpg", "cultural-celebration-gallery-09.jpg", "cultural-celebration-gallery-10.jpg", "cultural-celebration-gallery-11.jpg", "cultural-celebration-gallery-12.jpg", "cultural-celebration-gallery-13.jpg", "cultural-celebration-gallery-14.jpg", "cultural-celebration-gallery-15.jpg", "cultural-celebration-gallery-16.jpg"],
+    "focus": {
+     "cultural-celebration-gallery-17.jpg": "50% 45%",
+     "cultural-celebration-gallery-18.jpg": "50% 43%",
+     "cultural-celebration-gallery-19.jpg": "50% 80%",
+     "cultural-celebration-gallery-20.jpg": "50% 68%",
+     "cultural-celebration-gallery-21.jpg": "50% 61%",
+     "cultural-celebration-gallery-22.jpg": "50% 68%",
+     "cultural-celebration-gallery-23.jpg": "50% 73%",
+     "cultural-celebration-gallery-24.jpg": "50% 68%",
+     "cultural-celebration-gallery-25.jpg": "50% 50%",
+     "cultural-celebration-gallery-26.jpg": "50% 36%",
+     "cultural-celebration-gallery-27.jpg": "50% 50%",
+     "cultural-celebration-gallery-28.jpg": "50% 50%",
+     "cultural-celebration-gallery-29.jpg": "50% 50%",
+     "cultural-celebration-gallery-30.jpg": "50% 50%",
+     "cultural-celebration-gallery-31.jpg": "50% 50%",
+     "cultural-celebration-gallery-32.jpg": "50% 50%",
+     "cultural-celebration-gallery-33.jpg": "50% 50%",
+     "cultural-celebration-gallery-34.jpg": "50% 50%",
+     "cultural-celebration-gallery-35.jpg": "50% 59%",
+     "cultural-celebration-gallery-36.jpg": "50% 61%",
+     "cultural-celebration-gallery-37.jpg": "50% 95%",
+     "cultural-celebration-gallery-38.jpg": "50% 27%",
+     "cultural-celebration-gallery-39.jpg": "50% 68%",
+     "cultural-celebration-gallery-40.jpg": "50% 50%",
+     "cultural-celebration-gallery-41.jpg": "50% 64%",
+     "cultural-celebration-gallery-42.jpg": "50% 64%",
+     "cultural-celebration-gallery-43.jpg": "50% 77%",
+     "cultural-celebration-gallery-44.jpg": "50% 40%",
+     "cultural-celebration-gallery-45.jpg": "50% 50%",
+     "cultural-celebration-gallery-46.jpg": "50% 43%",
+     "cultural-celebration-gallery-47.jpg": "50% 64%",
+     "cultural-celebration-gallery-48.jpg": "50% 53%",
+     "cultural-celebration-gallery-49.jpg": "50% 50%",
+     "cultural-celebration-gallery-50.jpg": "50% 50%",
+     "cultural-celebration-gallery-51.jpg": "50% 50%",
+     "cultural-celebration-gallery-52.jpg": "50% 50%",
+     "cultural-celebration-gallery-53.jpg": "50% 50%",
+     "cultural-celebration-gallery-54.jpg": "50% 50%",
+     "cultural-celebration-gallery-55.jpg": "50% 50%",
+     "cultural-celebration-gallery-56.jpg": "50% 50%",
+     "cultural-celebration-gallery-57.jpg": "50% 50%",
+     "cultural-celebration-gallery-58.jpg": "50% 50%",
+     "cultural-celebration-gallery-59.jpg": "50% 50%",
+     "cultural-celebration-gallery-60.jpg": "50% 50%"
+    }
    },
    {
     "type": "cta"
@@ -1495,8 +1561,11 @@ export const CONTENT = {
     "eyebrow": "Achievements",
     "title": "Our Student Achievements",
     "equal": true,
-    "items": ["achievements-gallery-01.jpg", "achievements-gallery-02.jpg", "achievements-gallery-03.jpg", "achievements-gallery-04.jpg", "achievements-gallery-05.jpg", "achievements-gallery-06.jpg", "achievements-gallery-07.jpg", "achievements-gallery-08.jpg", "achievements-gallery-09.jpg", "achievements-gallery-10.jpg", "achievements-gallery-11.jpg", "achievements-gallery-12.jpg", "achievements-gallery-13.jpg", "achievements-gallery-14.jpg", "achievements-gallery-15.jpg", "achievements-gallery-16.jpg", "achievements-gallery-17.jpg", "achievements-gallery-18.jpg", "achievements-gallery-19.jpg"],
+    "rows": true,
+    "items": ["achievements-gallery-20.jpg", "achievements-gallery-21.jpg", "achievements-gallery-01.jpg", "achievements-gallery-02.jpg", "achievements-gallery-03.jpg", "achievements-gallery-04.jpg", "achievements-gallery-05.jpg", "achievements-gallery-06.jpg", "achievements-gallery-07.jpg", "achievements-gallery-08.jpg", "achievements-gallery-09.jpg", "achievements-gallery-10.jpg", "achievements-gallery-11.jpg", "achievements-gallery-12.jpg", "achievements-gallery-13.jpg", "achievements-gallery-14.jpg", "achievements-gallery-15.jpg", "achievements-gallery-16.jpg", "achievements-gallery-17.jpg", "achievements-gallery-18.jpg", "achievements-gallery-19.jpg"],
     "focus": {
+     "achievements-gallery-20.jpg": "50% 50%",
+     "achievements-gallery-21.jpg": "50% 32%",
      "achievements-gallery-04.jpg": "50% 37%",
      "achievements-gallery-10.jpg": "50% 42%"
     }

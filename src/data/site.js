@@ -40,8 +40,8 @@ export const FOOTER_COLS = [
     ["Co-Curricular", "/co-curricular"], ["Achievements", "/achievements"],
   ]},
   { h: "Admissions", items: [
-    ["Admission Process", "/admissions/process"], ["Eligibility", "/admissions/eligibility"],
-    ["Fee Structure", "/admissions/fee-structure"], ["FAQs", "/admissions/faqs"],
+    ["Admission Process", "/admissions"], ["Eligibility", "/admissions"],
+    ["Fee Structure", "/admissions"], ["FAQs", "/admissions"],
     ["Careers", "/careers"],
   ]},
 ];
